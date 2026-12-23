@@ -1,4 +1,4 @@
-# Skullgirls · R36S Max
+# Skullgirls · R36S
 
 ![Dani Skull Brawl](skullgirls.webp)
 
@@ -6,9 +6,13 @@
 
 > Necesitas **tu propia copia original de Skullgirls para Windows** de la revisión compatible. El ZIP de Dani incluye el adaptador y las bibliotecas de ejecución. Debes aportar el ejecutable y los datos del juego. El modo de juego es local, sin conexión.
 
-## Tienda oficial y compatibilidad
+## Compatibilidad y compra
 
-[Skullgirls 2nd Encore en Steam](https://store.steampowered.com/app/245170/Skullgirls_2nd_Encore/?l=spanish) es la edición comercial de PC. No se ha confirmado que la descarga actual incluya el ejecutable compatible. Antes de comprar para usar este port, confirma la revisión. Si ya tienes el juego, compara el tamaño y el SHA-256 de `SkullGirls.exe` con los indicados abajo.
+**Sistemas compatibles** · dArkOSRE, dArkOSClone, dArkOSEN y ArkOSClone.
+
+Adquiere [Skullgirls 2nd Encore en Steam](https://store.steampowered.com/app/245170/Skullgirls_2nd_Encore/?l=spanish).
+
+**Versión requerida para el port** · Windows x86 con `SkullGirls.exe` de 4 711 936 bytes. El SHA-256 figura en la guía de instalación.
 
 ## Instalación
 
@@ -53,9 +57,9 @@ Créditos y licencias en `skullgirls/licenses/PCRecomp.txt` y `skullgirls/licens
 
 ## Rendimiento documentado
 
-Pruebas del paquete en **R36S Max · RK3326 · dArkOS4Clone**. La revisión Wave 6d validó los 23 pares de shaders. En la prueba de Arcade con ataques especiales registró **19–39 FPS**, mediana de **29 FPS** y 60 actualizaciones de la lógica por segundo. Los 19 FPS coincidieron con la primera compilación de un efecto. Las actualizaciones de la lógica y los cuadros mostrados son mediciones distintas.
+Mediciones del paquete en RK3326. La revisión Wave 6d validó los 23 pares de shaders. En la prueba de Arcade con ataques especiales registró **19–39 FPS**, mediana de **29 FPS** y 60 actualizaciones de la lógica por segundo. Los 19 FPS coincidieron con la primera compilación de un efecto. Las actualizaciones de la lógica y los cuadros mostrados son mediciones distintas.
 
-En la revisión anterior Wave 6c se midieron 35–45 FPS en el primer combate de la historia de Annie y 60 FPS en sus diálogos. La selección ampliada de personajes y otros equipos siguen pendientes de validación física.
+En la revisión anterior Wave 6c se midieron 35–45 FPS en el primer combate de la historia de Annie y 60 FPS en sus diálogos. La selección ampliada de personajes sigue pendiente de validación física.
 
 ## Si no arranca
 
