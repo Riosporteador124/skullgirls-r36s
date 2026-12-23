@@ -55,11 +55,9 @@ El adaptador usa **recompilación estática de x86 a ARM64**. La lógica adaptad
 
 Créditos y licencias en `skullgirls/licenses/PCRecomp.txt` y `skullgirls/licenses/FAudio.txt`.
 
-## Rendimiento documentado
+## Rendimiento en combate
 
-Mediciones del paquete en RK3326. La revisión Wave 6d validó los 23 pares de shaders. En la prueba de Arcade con ataques especiales registró **19–39 FPS**, mediana de **29 FPS** y 60 actualizaciones de la lógica por segundo. Los 19 FPS coincidieron con la primera compilación de un efecto. Las actualizaciones de la lógica y los cuadros mostrados son mediciones distintas.
-
-En la revisión anterior Wave 6c se midieron 35–45 FPS en el primer combate de la historia de Annie y 60 FPS en sus diálogos. La selección ampliada de personajes sigue pendiente de validación física.
+**25–40 FPS** según las pruebas de Dani. Pulsa **R3** para ver los FPS durante la partida. El rendimiento puede variar según los efectos y la primera compilación de shaders.
 
 ## Si no arranca
 
