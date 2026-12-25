@@ -6,6 +6,19 @@
 
 > Necesitas **tu propia copia original de Skullgirls para Windows** de la revisión compatible. El ZIP de Dani incluye el adaptador y las bibliotecas de ejecución. Debes aportar el ejecutable y los datos del juego. El modo de juego es local, sin conexión.
 
+## Código del adaptador
+
+[Explorar el código en GitHub](src/) · [Skullgirls.sh](src/Skullgirls.sh)
+
+El lanzador comprueba los datos originales y prepara el entorno gráfico. Los scripts de compatibilidad configuran la memoria y las bibliotecas.
+
+- [memory-session.sh](src/skullgirls/compat/memory-session.sh)
+- [native-graphics.sh](src/skullgirls/compat/native-graphics.sh)
+- [portcompat.sh](src/skullgirls/compat/portcompat.sh)
+- [portlibs.sh](src/skullgirls/compat/portlibs.sh)
+
+La carpeta `src/` reúne los archivos de código disponibles en el paquete de distribución. Es una publicación parcial. Faltan componentes para recompilar el port completo desde cero. Para jugar, descarga el ZIP de [Releases](https://github.com/Riosporteador124/skullgirls-r36s/releases/latest) y usa tu propia copia del juego.
+
 ## Compatibilidad y compra
 
 **Sistemas compatibles** · dArkOSRE, dArkOSClone, dArkOSEN y ArkOSClone.
