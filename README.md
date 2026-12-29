@@ -1,4 +1,4 @@
-<h1 align="center">Skullgirls</h1>
+<h1 align="center">Skullgirls para R36S</h1>
 <p align="center"><strong>Port por Dani · R36S</strong><br>PC · ≈ 32,5 FPS estimados</p>
 <p align="center">
   <a href="https://github.com/Riosporteador124/skullgirls-r36s/releases/tag/r36s-2026-12-23"><img src="skullgirls.webp" width="760" alt="Dani Skull Brawl"></a>
@@ -88,3 +88,7 @@ Comprueba la revisión del ejecutable y el contenido de ambas carpetas. Si falla
 ## Créditos y licencias
 
 Port para Linux ARM por **Dani**. Los derechos del juego y sus recursos corresponden a sus autores. Cada componente de terceros conserva su licencia. Consulta los avisos incluidos en la descarga.
+
+## Más ports para R36S
+
+Explora el [índice de Ports by Dani](https://github.com/Riosporteador124/ports-by-dani#juegos) para encontrar otros juegos de lucha como Guilty Gear X2 #Reload y consultar sus requisitos.
